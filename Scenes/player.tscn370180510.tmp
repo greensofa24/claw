@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cdg82mh4ljjty"]
+
+[ext_resource type="Script" uid="uid://ch8rsrmajuq8v" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://2x5wqdelfqyd" path="res://Sprites/duck.png" id="2_cvnsp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cvnsp"]
+radius = 6.874999
+
+[node name="Player" type="CharacterBody2D" unique_id=2079657186]
+script = ExtResource("1_v0iea")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1660205870 groups=["player"]]
+position = Vector2(38.5, 22.5)
+scale = Vector2(3.2, 3.2)
+texture = ExtResource("2_cvnsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=972006655]
+position = Vector2(30, 22)
+scale = Vector2(3.1999998, 3.1999998)
+shape = SubResource("CircleShape2D_cvnsp")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1491573511]
+position = Vector2(3.8146973e-06, 1.9073486e-06)
+scale = Vector2(0.99999994, 0.99999994)
+polygon = PackedVector2Array(36, 44, 65, 44, 77, 34, 77, 12, 72, 9, 59, 22, 50, 20)

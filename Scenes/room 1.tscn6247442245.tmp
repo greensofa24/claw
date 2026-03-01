@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dd2gqei21tr1h"]
+
+[ext_resource type="Script" uid="uid://ecdtf53l8kvc" path="res://Scripts/room_1.gd" id="2_6fcgg"]
+
+[node name="Room" type="Node2D" unique_id=384066167]
+script = ExtResource("2_6fcgg")
+metadata/_custom_type_script = "uid://cr0xga3y3cxpg"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1031635343]
+position = Vector2(576, 320)

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dbidiv0m2m7al"]
+
+[ext_resource type="Script" uid="uid://du2gxapul78mv" path="res://Scripts/room_2.gd" id="1_02hbq"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_02hbq"]
+normal = Vector2(1, 0)
+distance = -787.999
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xfiui"]
+normal = Vector2(-1, 0)
+distance = 7.0
+
+[node name="Room" type="Node2D" unique_id=1720310205]
+script = ExtResource("1_02hbq")
+metadata/_custom_type_script = "uid://cr0xga3y3cxpg"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2051886688]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=368758263]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1154209651]
+position = Vector2(788, 6)
+shape = SubResource("WorldBoundaryShape2D_02hbq")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1575463259]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2042626778]
+position = Vector2(1159, 0)
+shape = SubResource("WorldBoundaryShape2D_xfiui")

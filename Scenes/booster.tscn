@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cij7f84klnjr5"]
+
+[ext_resource type="Texture2D" uid="uid://d37opkpdydjva" path="res://Sprites/boost up.png" id="1_j8mli"]
+[ext_resource type="Script" uid="uid://r1hcjicol885" path="res://Scripts/booster.gd" id="1_tf3vi"]
+
+[node name="Area2D" type="Area2D" unique_id=711609218]
+script = ExtResource("1_tf3vi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=74779647]
+position = Vector2(21, 27)
+scale = Vector2(2, 2)
+texture = ExtResource("1_j8mli")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2061849168]
+position = Vector2(20, 24.032955)
+scale = Vector2(2, 3.002197)
+polygon = PackedVector2Array(-10, 2, 0.5, -9, 11, 2, 11, 11, 0.5, 1, -10, 11)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

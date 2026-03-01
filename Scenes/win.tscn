@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cockk3ifpn5nr"]
+
+[ext_resource type="AudioStream" uid="uid://b3oic53lf6ltv" path="res://Music/The Duck Song.mp3" id="1_j84t1"]
+
+[node name="Node2D" type="Node2D" unique_id=562851184]
+
+[node name="Label" type="Label" parent="." unique_id=981565095]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "WIN"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=402862754]
+stream = ExtResource("1_j84t1")
+volume_db = 20.0
+autoplay = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1883066739]

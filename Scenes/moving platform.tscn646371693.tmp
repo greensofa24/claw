@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://4wrvhtle5rs6"]
+
+[ext_resource type="Texture2D" uid="uid://dh81ithfcgjrc" path="res://Sprites/fidget spinner.png" id="1_0h2sg"]
+[ext_resource type="Script" uid="uid://4sra4rouh0s2" path="res://Scripts/moving_platform.gd" id="1_808um"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n5262"]
+size = Vector2(82.5, 16)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=1279929332]
+script = ExtResource("1_808um")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1336444920]
+position = Vector2(49, 4)
+scale = Vector2(3, 3)
+texture = ExtResource("1_0h2sg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=283693060]
+position = Vector2(41.5, 10)
+shape = SubResource("RectangleShape2D_n5262")

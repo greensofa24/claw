@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cdg82mh4ljjty"]
+
+[ext_resource type="Script" uid="uid://ch8rsrmajuq8v" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://2x5wqdelfqyd" path="res://Sprites/duck.png" id="2_cvnsp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3dogw"]
+size = Vector2(24, 14)
+
+[node name="Player" type="CharacterBody2D" unique_id=299833391]
+script = ExtResource("1_v0iea")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1660205870]
+position = Vector2(38.5, 22.5)
+scale = Vector2(3.2, 3.2)
+texture = ExtResource("2_cvnsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=972006655]
+position = Vector2(38.5, 22.5)
+scale = Vector2(3.2, 3.2)
+shape = SubResource("RectangleShape2D_3dogw")
